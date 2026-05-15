@@ -76,7 +76,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Surya-Shakti empowers every household with a rooftop solar panel to understand, monitor and optimize their energy usage. We turn raw electrical data into meaningful insights that help citizens transition from being consumers to Prosumers — Producer + Consumer."
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:lineSpacingExtra="4dp" />
             </LinearLayout>
@@ -130,7 +130,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Accelerating clean energy adoption at household level"
-                            android:textColor="@color/solar_white"
+                            android:textColor="@color/solar_black"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -162,7 +162,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Reducing load on the central power grid"
-                            android:textColor="@color/solar_white"
+                            android:textColor="@color/solar_black"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -193,7 +193,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Putting money back into citizens' hands through lower bills"
-                            android:textColor="@color/solar_white"
+                            android:textColor="@color/solar_black"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -224,49 +224,49 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="⚡  Daily energy generation logging"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🏠  Home consumption tracking"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="💰  Net savings calculation"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="📊  30-day savings report"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🌤️  Weather simulation"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🏆  Achievement badges"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="💡  Energy saving tips"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
@@ -295,35 +295,35 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="📱  Kotlin + Android Studio"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🗄️  Room Database"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🔄  MVVM Architecture"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="📊  MPAndroidChart"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp"
                     android:paddingBottom="6dp" />
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🧭  Navigation Component"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="13sp" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>

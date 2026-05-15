@@ -154,7 +154,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="⏱️ Payback Period: -- years"
-                        android:textColor="@color/solar_white"
+                        android:textColor="@color/solar_yellow"
                         android:textSize="14sp"
                         android:paddingBottom="6dp" />
 

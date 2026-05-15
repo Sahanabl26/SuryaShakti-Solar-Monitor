@@ -200,7 +200,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Panel Capacity: 2.0 kW"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="14sp"
                     android:paddingBottom="8dp" />
 
@@ -209,7 +209,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Rate per Unit: ₹8.0/kWh"
-                    android:textColor="@color/solar_white"
+                    android:textColor="@color/solar_black"
                     android:textSize="14sp"
                     android:paddingBottom="8dp" />
 
